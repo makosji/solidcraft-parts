@@ -1,0 +1,94 @@
+{
+  "commands": [
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 16,
+        "height": 24,
+        "base": [16, 16, 0],
+        "operation": "join",
+        "body_name": "Neck"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 32,
+        "width": 32,
+        "height": 24,
+        "base": [0, 0, 24],
+        "operation": "join",
+        "body_name": "Jaw"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 32,
+        "width": 32,
+        "height": 24,
+        "base": [0, 0, 48],
+        "operation": "join",
+        "body_name": "Face"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 32,
+        "width": 24,
+        "height": 24,
+        "base": [0, 4, 72],
+        "operation": "join",
+        "body_name": "Forehead"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 24,
+        "width": 24,
+        "height": 24,
+        "base": [4, 4, 96],
+        "operation": "join",
+        "body_name": "Dome"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 10,
+        "width": 8,
+        "height": 6,
+        "base": [4, 12, 60],
+        "operation": "join",
+        "body_name": "EyeLeft"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 10,
+        "width": 8,
+        "height": 6,
+        "base": [18, 12, 60],
+        "operation": "join",
+        "body_name": "EyeRight"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Neck", "Jaw", "Face", "Forehead", "Dome"],
+        "color": "#E23636"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["EyeLeft", "EyeRight"],
+        "color": "#FFFFFF"
+      }
+    }
+  ]
+}
